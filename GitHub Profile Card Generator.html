@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>GitHub Profile Card Generator — moved to Vite</title>
+  <style>
+    body { margin: 0; background: #0a0c10; color: #e6edf3; font-family: 'JetBrains Mono', ui-monospace, monospace; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+    .box { max-width: 480px; padding: 40px; border: 1px solid #1f2430; border-radius: 18px; background: #12151c; }
+    h1 { margin: 0 0 8px; font-size: 18px; color: #00ff9c; }
+    p  { margin: 0 0 16px; color: #8b949e; font-size: 13px; line-height: 1.7; }
+    code { background: #1d2130; padding: 2px 8px; border-radius: 5px; color: #00d4ff; font-size: 13px; }
+    .steps { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 10px; }
+    .steps li { display: flex; align-items: center; gap: 12px; }
+    .n { width: 24px; height: 24px; border-radius: 50%; background: #1d2130; border: 1px solid #2a3040; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; color: #6e7681; flex-shrink: 0; }
+    a { color: #00ff9c; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>This project now uses Vite</h1>
+    <p>The app has been refactored into separate files. Open a terminal in this folder and run:</p>
+    <ol class="steps">
+      <li><span class="n">1</span><code>npm install</code></li>
+      <li><span class="n">2</span><code>npm run dev</code></li>
+      <li><span class="n">3</span>Open <a href="http://localhost:5173" target="_blank">localhost:5173</a></li>
+    </ol>
+    <p>Or open <a href="index.html">index.html</a> directly — but you must serve it via a local server for the app to load correctly.</p>
+  </div>
+</body>
+</html>
